@@ -1,0 +1,13 @@
+# SGDK build output
+/out/
+/res/resources.h
+
+# Local editor configuration
+/.vscode/
+/.idea/
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
